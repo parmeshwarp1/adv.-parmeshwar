@@ -1016,19 +1016,16 @@
 
 .slide1 {
     background-image: url(images/open-office.jpeg);  
-      height: 70%;
-    obeject-fit:cover;
+   
 }
 
 .slide2 {
     background-image: url(images/adv.jpeg);  
- height: 70%;
-    obeject-fit:cover;}
+ }
 
 .slide3 {
     background-image: url(images/divorce-lawyer.jpeg);
- height: 70%;
-    obeject-fit:cover;
+
 }
 
 
