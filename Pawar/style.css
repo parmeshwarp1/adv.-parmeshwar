@@ -1023,6 +1023,16 @@
 .slide3 {
     background-image: url(images/divorce-lawyer.jpeg);
 }
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 88px 0 72px;
+    }
+
+    .slide {
+        background-attachment: scroll;
+    }
+}
 
 .hero-content {
     position: relative;
