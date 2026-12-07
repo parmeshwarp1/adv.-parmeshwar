@@ -1010,7 +1010,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
+    height: 70%;
     background: linear-gradient(135deg, rgba(26, 35, 56, 0.8), rgba(0, 0, 0, 0.6));
 }
 
@@ -1023,16 +1023,7 @@
 .slide3 {
     background-image: url(images/divorce-lawyer.jpeg);
 }
-@media (max-width: 768px) {
-    .hero {
-        min-height: auto;
-        padding: 88px 0 72px;
-    }
 
-    .slide {
-        background-attachment: scroll;
-    }
-}
 
 .hero-content {
     position: relative;
